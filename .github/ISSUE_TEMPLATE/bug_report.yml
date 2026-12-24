@@ -1,0 +1,91 @@
+name: Relatar um problema
+description: Algo não funcionou, travou ou apareceu errado.
+title: "[Problema]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por avisar. Escreva do seu jeito, sem termos técnicos.
+
+        **Este relato é público.** Não inclua dados de processo real, nem em imagem: nome de parte, número do processo, trecho dos autos. Não inclua senhas nem chaves de integração.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Antes de enviar
+      options:
+        - label: Não há dados de processo real nem senhas neste relato.
+          required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: O que aconteceu?
+      placeholder: Cliquei em Comparativa, escolhi as três IAs e só duas responderam.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Como repetir?
+      description: O passo a passo, do começo até o problema.
+      placeholder: |
+        1. Abri uma conversa nova
+        2. Escolhi Comparativa
+        3. Marquei ChatGPT, Claude e Gemini
+        4. Enviei o pedido
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: O que você esperava?
+      placeholder: As três respostas lado a lado.
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Em que parte do aplicativo?
+      options:
+        - Conversa individual
+        - Comparativa ou síntese
+        - Colaborativa
+        - Análise em massa
+        - Documentos e fontes
+        - Minuta e Word
+        - Integrações
+        - Conexão com as IAs
+        - Barra lateral e grupos
+        - Configurações
+        - Instalação
+        - Outra ou não sei
+    validations:
+      required: true
+
+  - type: dropdown
+    id: ai
+    attributes:
+      label: Com qual IA?
+      multiple: true
+      options:
+        - ChatGPT
+        - Claude
+        - Gemini
+        - Não depende da IA
+
+  - type: input
+    id: version
+    attributes:
+      label: Versão
+      description: Está em Configurações, Sobre.
+      placeholder: 0.1.23
+
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Imagens ou mensagens de erro
+      description: Arraste a imagem para cá. Confira antes se não aparece nenhum dado de processo real.
