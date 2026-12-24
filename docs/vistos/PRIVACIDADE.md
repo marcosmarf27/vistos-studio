@@ -125,6 +125,12 @@ Em "Acesso total", nada é perguntado.
 
 Documentos, páginas e respostas de ferramentas são tratados como material de análise. Todo agente recebe a regra de ignorar ordens encontradas ali, e os pedidos redigidos pelo aplicativo a repetem. Isso reduz o risco, mas não o elimina: a barreira real é a autorização humana antes de alterar ou executar.
 
+### Habilidades
+
+Uma habilidade instalada pela Biblioteca vale para **todas** as conversas daquela IA, inclusive fora do Vistos Studio. O texto dela é uma ordem, não um documento em análise, e os programas que ela traz rodam neste computador com as permissões da conversa. O aplicativo mostra a descrição e a lista de programas antes de instalar, mas não examina o que eles fazem. Instale só de quem você confia.
+
+As IAs não recebem ferramenta para instalar ou remover habilidades. No modo Automático ou em "Acesso total", porém, uma IA ainda pode gravar arquivos por conta própria, como em qualquer pasta.
+
 ## Credenciais
 
 - O login de cada IA fica com a ferramenta oficial dela. O aplicativo não captura nem copia esses tokens.

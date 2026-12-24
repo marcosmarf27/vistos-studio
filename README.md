@@ -28,11 +28,11 @@ Uma iniciativa TecJustiça.
 
 ## Baixar
 
-Versão 0.1.24, **de teste**.
+Versões **de teste**: 0.1.25 para Windows e 0.1.24 para Mac.
 
 | Seu computador       | Arquivo                                                                                                |
 | -------------------- | ------------------------------------------------------------------------------------------------------ |
-| Windows 10 ou 11     | [Vistos-Studio-0.1.24-x64.exe](../../releases/download/v0.1.24/Vistos-Studio-0.1.24-x64.exe)           |
+| Windows 10 ou 11     | [Vistos-Studio-0.1.25-x64.exe](../../releases/download/v0.1.25/Vistos-Studio-0.1.25-x64.exe)           |
 | Mac com **chip** Apple | [Vistos-Studio-0.1.24-arm64.dmg](../../releases/download/v0.1.24/Vistos-Studio-0.1.24-arm64.dmg)     |
 | Mac com **processador** Intel | [Vistos-Studio-0.1.24-x64.dmg](../../releases/download/v0.1.24/Vistos-Studio-0.1.24-x64.dmg)  |
 
@@ -67,6 +67,7 @@ Não é preciso chave de API. O Vistos Studio não vende acesso: modelos e limit
 - **Resposta com a fonte ao lado**: clique na referência e o documento abre na página citada.
 - **Minuta no Word**: edite no aplicativo e baixe em `.docx`.
 - **Integrações (MCP)**: ligue sistemas do tribunal. De fábrica, só para consulta.
+- **Habilidades**: instale um roteiro pronto nas três IAs de uma vez. Por enquanto, só no Windows.
 
 <img src="./docs/vistos/imagens/analise-em-massa.webp" width="860" alt="Análise em massa: escolha de onde estão os processos, números colados e pedido pronto" />
 

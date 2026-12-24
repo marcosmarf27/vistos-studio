@@ -1,6 +1,6 @@
 # Manual do Vistos Studio
 
-Para quem analisa processos e quer usar o ChatGPT, o Claude e o Gemini juntos. Versão 0.1.24 para Windows e Mac. Dezembro de 2026.
+Para quem analisa processos e quer usar o ChatGPT, o Claude e o Gemini juntos. Versão 0.1.25 para Windows e 0.1.24 para Mac. Dezembro de 2026.
 
 As telas mostram processos fictícios e respostas de demonstração.
 
@@ -83,7 +83,7 @@ _Você precisa do aplicativo instalado e de pelo menos uma IA conectada._
 
 **No Windows:**
 
-1. Abra o arquivo **Vistos-Studio-0.1.24-x64.exe**.
+1. Abra o arquivo **Vistos-Studio-0.1.25-x64.exe**.
 2. O Windows pode avisar que não conhece o programa. Isso acontece porque o instalador ainda não tem assinatura digital. Se você recebeu o arquivo de quem confia, clique em **Mais informações** e em **Executar assim mesmo**.
 3. Espere terminar e abra o **Vistos Studio**.
 
@@ -220,7 +220,7 @@ No campo de mensagem, três sinais abrem uma lista:
 | ------ | ----------------------------------- | ------------------------------------------------ |
 | **@**  | Documentos, IAs e outras conversas  | Leia **@02-contrato.pdf** e diga qual é a multa. |
 | **/**  | Pedidos prontos                     | **/resumo**                                      |
-| **$**  | Habilidades instaladas nas suas IAs | Só para quem já usa habilidades.                 |
+| **$**  | Habilidades instaladas nas suas IAs | **$contar-prazo**                                |
 
 > [!TIP]
 > **Dica.** Você não é obrigado a usar o **@**. Sem ele, a IA procura nos documentos da pasta. Use quando quiser apontar um documento certo.
@@ -565,6 +565,33 @@ Na conversa, digite **/** e o começo do nome. Ou clique no botão dele, embaixo
 <img src="imagens/manual/43-pedido-com-gemini.webp" alt="O Gemini levantou as partes e a IA principal conferiu." width="760">
 
 <sub>Figura 31. O Gemini levantou as partes e a IA principal conferiu.</sub>
+
+### Instalar uma habilidade em todas as IAs
+
+Uma **habilidade** é um roteiro pronto, feito por você ou por outra pessoa. Ela pode trazer programas, como um que conta prazos. Vem em um arquivo **.zip** ou **.skill**, ou em uma pasta.
+
+1. Na barra da esquerda, clique em **Biblioteca**.
+2. Desça até **Habilidades das suas IAs**.
+3. Clique em **Instalar em todas as IAs** e escolha o arquivo ou a pasta.
+4. Leia o aviso. Ele diz o nome, para quais IAs ela vai e quais programas traz.
+5. Clique em **Confirmar**.
+
+Pronto. Abra uma conversa nova, digite **$** e escolha a habilidade.
+
+- **Tem duas contas da mesma IA?** Ela vai para as duas.
+- **Ligou outra IA depois?** Clique em **Instalar onde falta**, ao lado da habilidade.
+- **Chegou uma versão nova?** Instale por cima. O aplicativo pergunta antes de trocar.
+- **Não quer mais?** Clique na lixeira. Ela sai de todas as IAs.
+
+As habilidades que você já tinha em cada IA continuam lá. O aplicativo não as troca nem as apaga.
+
+> [!WARNING]
+> **Atenção.** Uma habilidade dá ordens às suas IAs, e os programas dela rodam no seu computador. Instale só o que vier de quem você confia.
+
+> [!TIP]
+> **Dica.** A habilidade é só um texto, sem programas? Você também pode usar **Importar**, no alto da Biblioteca. Ela vira um pedido pronto, com botão e **/**.
+
+Este recurso existe a partir da versão 0.1.25. Por enquanto, só no Windows.
 
 ## 12. Análise em massa
 
@@ -962,6 +989,7 @@ _Quase tudo se resolve em Configurações._
 | A análise em massa parou.                              | Ela só anda com o aplicativo aberto. Abra de novo e continue a fila.                                                   |
 | A integração não aparece na análise em massa.          | Ela precisa estar ligada em **Integrações**. Se está em **Encontradas nas suas IAs**, traga para o aplicativo.         |
 | O ditado por voz não entende português.                | Vá em **Configurações**, **Voz**. Escolha um modelo que entenda português e deixe **Idioma da fala** em português.     |
+| A habilidade não aparece quando digito **$**.          | Abra uma conversa nova. Depois veja, na **Biblioteca**, se ela está instalada na IA que você escolheu.                 |
 | A resposta veio ruim.                                  | Diga o que faltou, aponte o documento com **@** ou aumente o raciocínio.                                               |
 
 ### Quem lê os documentos?
