@@ -2,7 +2,7 @@
 
 Encontrou uma falha de segurança no Vistos Studio? Avise em particular:
 
-1. Abra a aba [Security](https://github.com/marcosmarf27/vistos-studio-releases/security) deste repositório.
+1. Abra a aba [Security](https://github.com/marcosmarf27/vistos-studio/security) deste repositório.
 2. Clique em **Report a vulnerability**.
 3. Conte o que acontece, como repetir e qual é o risco.
 

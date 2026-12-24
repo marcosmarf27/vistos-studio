@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: Manual do Vistos Studio
-    url: https://github.com/marcosmarf27/vistos-studio-releases/blob/main/docs/vistos/MANUAL.md
+    url: https://github.com/marcosmarf27/vistos-studio/blob/main/docs/vistos/MANUAL.md
     about: Passo a passo com imagens. Veja também o capítulo "Problemas comuns".
   - name: Falha de segurança
-    url: https://github.com/marcosmarf27/vistos-studio-releases/security/advisories/new
+    url: https://github.com/marcosmarf27/vistos-studio/security/advisories/new
     about: Avise em particular. Não abra uma issue pública.
