@@ -1,6 +1,6 @@
 # Manual do Vistos Studio
 
-Para quem analisa processos e quer usar o ChatGPT, o Claude e o Gemini juntos. Versão 0.1.25 para Windows e 0.1.24 para Mac. Dezembro de 2026.
+Para quem analisa processos e quer usar o ChatGPT, o Claude e o Gemini juntos. Versão 0.1.25 para Windows e Mac. Dezembro de 2026.
 
 As telas mostram processos fictícios e respostas de demonstração.
 
@@ -76,7 +76,6 @@ _Você precisa do aplicativo instalado e de pelo menos uma IA conectada._
 - Você usa a **sua assinatura**. Não precisa de chave de API.
 - Cada empresa decide quais planos dão acesso e qual é o limite de uso. Confira no site dela.
 
-> [!None]
 > **Para que servem esses programas.** O Codex, o Claude Code e o Antigravity são como a chave da sala de cada servidor. Você instala uma vez, entra com a sua conta e não mexe mais.
 
 ### Passo 1. Instalar o aplicativo
@@ -93,8 +92,8 @@ _Você precisa do aplicativo instalado e de pelo menos uma IA conectada._
 **No Mac**, há dois arquivos. Descubra qual é o seu:
 
 1. Clique no **menu Apple**, no alto da tela, e em **Sobre Este Mac**.
-2. Apareceu **Chip**? Use o arquivo **Vistos-Studio-0.1.24-arm64.dmg**.
-3. Apareceu **Processador**? Use o arquivo **Vistos-Studio-0.1.24-x64.dmg**.
+2. Apareceu **Chip**? Use o arquivo **Vistos-Studio-0.1.25-arm64.dmg**.
+3. Apareceu **Processador**? Use o arquivo **Vistos-Studio-0.1.25-x64.dmg**.
 
 Agora instale:
 
@@ -475,7 +474,6 @@ Tem uma integração, como a do PJe? Escreva o **nome dela** no pedido. Não pre
 
 O nome é o que está em **Configurações**, em **Integrações**. As ajudantes usam as mesmas integrações da chefe.
 
-> [!None]
 > **O que é um subagente.** Subagente é a ajudante. É o colega que recebeu uma parte do serviço, fez e devolveu.
 
 ## 10. Trocar a IA, o modelo e o raciocínio
@@ -591,7 +589,7 @@ As habilidades que você já tinha em cada IA continuam lá. O aplicativo não a
 > [!TIP]
 > **Dica.** A habilidade é só um texto, sem programas? Você também pode usar **Importar**, no alto da Biblioteca. Ela vira um pedido pronto, com botão e **/**.
 
-Este recurso existe a partir da versão 0.1.25. Por enquanto, só no Windows.
+Este recurso existe a partir da versão 0.1.25.
 
 ## 12. Análise em massa
 
